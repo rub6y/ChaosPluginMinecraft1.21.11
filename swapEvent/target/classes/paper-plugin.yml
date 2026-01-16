@@ -1,0 +1,4 @@
+name: swap
+version: '1.0-SNAPSHOT'
+main: com.swap.swap.Swap
+api-version: '1.21'

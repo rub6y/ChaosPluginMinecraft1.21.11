@@ -1,0 +1,5 @@
+swap:
+  min_interval_seconds: 60
+  max_interval_seconds: 120
+  swap_chance_percent: 75
+  swap_item_chance: 10

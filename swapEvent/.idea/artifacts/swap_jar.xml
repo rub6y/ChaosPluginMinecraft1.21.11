@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="swap:jar">
+    <output-path>$USER_HOME$/Documents/MinecraftPlugin/server/plugins/</output-path>
+    <root id="archive" name="swap.jar">
+      <element id="module-output" name="swap" />
+    </root>
+  </artifact>
+</component>
