@@ -1,0 +1,44 @@
+timing:
+  min_seconds: 1
+  max_seconds: 3
+  combo_chance: 2
+
+chaos:
+  random_potion: 3
+  launch_player: 2
+  explosion: 2
+  blindness: 2
+  drop_item: 3
+  drop_all_items: 1
+  water_trap: 1
+  throw_ender_pearl: 3
+  real_explosion: 1
+  spawn_creeper: 1
+  lightning_strike: 3
+  falling_anvil: 3
+
+potions:
+  enabled-effects:
+    SPEED:
+      min-duration-seconds: 5
+      max-duration-seconds: 20
+      min-amplifier: 0
+      max-amplifier: 1
+
+    SLOWNESS:
+      min-duration-seconds: 5
+      max-duration-seconds: 15
+      min-amplifier: 0
+      max-amplifier: 2
+
+    BLINDNESS:
+      min-duration-seconds: 3
+      max-duration-seconds: 7
+      min-amplifier: 0
+      max-amplifier: 0
+
+    POISON:
+      min-duration-seconds: 5
+      max-duration-seconds: 12
+      min-amplifier: 0
+      max-amplifier: 1

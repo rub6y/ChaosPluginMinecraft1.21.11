@@ -1,0 +1,4 @@
+name: randomEvents
+version: '1.0-SNAPSHOT'
+main: com.rdmevents.randomEvents.RandomEvents
+api-version: '1.21'
